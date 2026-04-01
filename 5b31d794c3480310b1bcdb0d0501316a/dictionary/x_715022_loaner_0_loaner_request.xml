@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0b2b9398c3880310b1bcdb0d05013153" extends="task" label="Loaner Request" max_length="40" name="x_715022_loaner_0_loaner_request" type="collection"/>
+</database>
