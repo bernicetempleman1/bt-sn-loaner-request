@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Loaner Request">ead95e95c3800b10b1bcdb0d05013165</sc_cat_item>
+        <sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 21:36:54</sys_created_on>
+        <sys_id>ead95e95c3800b10b1bcdb0d050131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Loaner Request</sys_name>
+        <sys_package display_value="Loaner Request" source="x_715022_loaner_0">5b31d794c3480310b1bcdb0d0501316a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5b31d794c3480310b1bcdb0d0501316a</sys_scope>
+        <sys_update_name>sc_cat_item_category_ead95e95c3800b10b1bcdb0d050131b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 21:36:54</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>
