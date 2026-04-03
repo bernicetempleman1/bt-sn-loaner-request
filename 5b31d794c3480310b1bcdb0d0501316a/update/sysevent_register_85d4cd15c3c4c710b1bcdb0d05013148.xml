@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description>Used to trigger an email to remind a user to pick up their loaner item</description>
+        <event_name>x_715022_loaner_0.pickUp</event_name>
+        <fired_by>Scheduled Script Execution - Loaner Item Pick Up</fired_by>
+        <priority>100</priority>
+        <queue/>
+        <suffix>pickUp</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 15:27:49</sys_created_on>
+        <sys_id>85d4cd15c3c4c710b1bcdb0d05013148</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_715022_loaner_0.pickUp</sys_name>
+        <sys_package display_value="Loaner Request" source="x_715022_loaner_0">5b31d794c3480310b1bcdb0d0501316a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5b31d794c3480310b1bcdb0d0501316a</sys_scope>
+        <sys_update_name>sysevent_register_85d4cd15c3c4c710b1bcdb0d05013148</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 16:54:47</sys_updated_on>
+        <table>x_715022_loaner_0_loaner_request</table>
+    </sysevent_register>
+</record_update>
